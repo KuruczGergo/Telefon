@@ -12,7 +12,14 @@ namespace Telefon
         public int ar;
         public int aktualistoltottseg;
 
-        public bool tud(string tudas)
+        public NormalTelefon(int maxtoltottseg, int ar, int aktualistoltottseg)
+        {
+            this.maxtoltottseg = maxtoltottseg;
+            this.ar = ar;
+            this.aktualistoltottseg = aktualistoltottseg;
+        }
+
+        public virtual bool tud(string tudas)
         {
             if (tudas == "Hívás")
             {
